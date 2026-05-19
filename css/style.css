@@ -1,0 +1,1275 @@
+/* ========== 全局樣式 ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft JhengHei", "微軟正黑體", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #000000;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* ========== 頂部推廣訊息欄 ========== */
+.top-promo-bar {
+    background-color: #b40101;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+/* ========== Header ========== */
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+    gap: 20px;
+}
+
+.logo h1 {
+    font-size: 24px;
+    color: #b40101;
+    font-weight: bold;
+}
+
+/* UX 痛點：搜尋框 placeholder 不清楚 */
+.search-bar {
+    flex: 1;
+    display: flex;
+    max-width: 500px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 2px solid #e0e0e0;
+    border-right: none;
+    font-size: 14px;
+}
+
+.search-bar input::placeholder {
+    color: #d8d8d8;
+    font-size: 12px;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    background-color: #c9a5a5;
+    color: #e8e8e8;
+    border: none;
+    font-size: 13px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-link {
+    color: #333333;
+    font-size: 14px;
+}
+
+.cart-link {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #333333;
+    font-size: 14px;
+    position: relative;
+}
+
+.cart-link.active {
+    color: #b40101;
+}
+
+.cart-icon {
+    font-size: 20px;
+}
+
+.cart-count {
+    background-color: #ff5353;
+    color: #ffffff;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    min-width: 20px;
+    text-align: center;
+}
+
+/* ========== 主導航 ========== */
+/* UX 痛點：導航連結間距太小、點擊區域不足 */
+.main-nav {
+    display: flex;
+    gap: 18px;
+    padding: 15px 0;
+    border-top: 1px solid #e0e0e0;
+}
+
+.nav-link {
+    color: #666666;
+    font-size: 13px;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s;
+}
+
+.nav-link:hover {
+    color: #888888;
+    border-bottom-color: transparent;
+}
+
+.nav-link.active {
+    color: #999999;
+    border-bottom-color: #d0d0d0;
+}
+
+.nav-link.disabled {
+    color: #cccccc;
+    cursor: not-allowed;
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+/* ========== 麵包屑 ========== */
+.breadcrumb {
+    padding: 15px 0;
+    font-size: 14px;
+    color: #666666;
+}
+
+.breadcrumb a {
+    color: #666666;
+}
+
+.breadcrumb a:hover {
+    color: #b40101;
+}
+
+.breadcrumb .separator {
+    margin: 0 8px;
+}
+
+/* ========== 分類標籤 ========== */
+.category-tabs {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.category-tab {
+    padding: 10px 20px;
+    background-color: transparent;
+    border: none;
+    color: #666666;
+    font-size: 15px;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s;
+}
+
+.category-tab:hover {
+    color: #b40101;
+}
+
+.category-tab.active {
+    color: #b40101;
+    border-bottom-color: #b40101;
+}
+
+/* ========== 工具欄 ========== */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #f5f5f5;
+}
+
+.sort-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sort-section label {
+    font-size: 14px;
+    color: #666666;
+}
+
+#sort-select {
+    padding: 8px 15px;
+    border: 1px solid #e0e0e0;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.clear-btn {
+    padding: 8px 15px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    color: #666666;
+    font-size: 14px;
+}
+
+.clear-btn:hover {
+    background-color: #f5f5f5;
+}
+
+/* ========== Banner ========== */
+.category-banner {
+    margin: 20px 0;
+    width: 100%;
+}
+
+.category-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ========== 頁面標題 ========== */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0 20px;
+}
+
+.page-title {
+    font-size: 24px;
+    color: #333333;
+    font-weight: bold;
+}
+
+.product-count {
+    font-size: 14px;
+    color: #666666;
+}
+
+/* ========== 視圖切換 ========== */
+/* UX 痛點：視圖切換按鈕不明顯，不易識別功能 */
+.view-switcher {
+    display: flex;
+    gap: 5px;
+}
+
+.view-btn {
+    padding: 6px 10px;
+    background-color: #fafafa;
+    border: 1px solid #e8e8e8;
+    font-size: 14px;
+    color: #aaaaaa;
+    cursor: pointer;
+}
+
+.view-btn.active {
+    background-color: #f0f0f0;
+    border-color: #d0d0d0;
+    color: #999999;
+}
+
+/* ========== 簡化版商品網格 (無按鈕) ========== */
+.product-grid-simple {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.product-card-simple {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s;
+    cursor: pointer;
+    position: relative;
+}
+
+.product-card-simple:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.product-image-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 100%;
+    overflow: hidden;
+    background-color: #f9f9f9;
+}
+
+.product-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-badges {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    z-index: 2;
+}
+
+.badge {
+    padding: 8px 12px;
+    font-size: 12px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.badge-hot {
+    background-color: #ff6b6b;
+}
+
+.badge-new {
+    background-color: #51cf66;
+}
+
+.badge-gift {
+    background-color: #9775fa;
+}
+
+.badge-limited {
+    background-color: #ffa94d;
+}
+
+.badge-app {
+    background-color: #339af0;
+}
+
+.badge-promo {
+    background-color: #ff6b6b;
+}
+
+.product-label-top-right {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #ff6b6b;
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.product-info-simple {
+    padding: 15px;
+}
+
+/* UX 痛點：商品標題字太小，難以閱讀 */
+.product-title-simple {
+    font-size: 12px;
+    color: #888888;
+    margin-bottom: 10px;
+    min-height: 40px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.3;
+}
+
+/* UX 痛點：價格顯示不夠突出 */
+.product-price-simple {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    margin-bottom: 5px;
+}
+
+.original-price {
+    font-size: 12px;
+    color: #bbbbbb;
+    text-decoration: line-through;
+}
+
+.sale-price {
+    font-size: 18px;
+    color: #999999;
+    font-weight: normal;
+}
+
+.product-discount {
+    font-size: 10px;
+    color: #cccccc;
+}
+
+/* ========== 圖標連結 ========== */
+.icon-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    color: #333333;
+}
+
+.icon-link .icon {
+    font-size: 20px;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #ff5353;
+    color: #ffffff;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 11px;
+    min-width: 18px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.cart-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 8px;
+}
+
+/* ========== 商品詳情頁 ========== */
+.product-detail-page {
+    padding: 20px 0;
+}
+
+.product-detail-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* 商品圖片區 */
+.product-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.main-image-container {
+    width: 100%;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.main-image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.thumbnail-container {
+    display: flex;
+    gap: 10px;
+}
+
+.thumbnail {
+    width: calc(25% - 7.5px);
+    aspect-ratio: 1;
+    object-fit: cover;
+    border: 2px solid #e0e0e0;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.thumbnail:hover,
+.thumbnail.active {
+    border-color: #b40101;
+}
+
+/* 商品資訊區 */
+.product-info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.product-detail-title {
+    font-size: 28px;
+    color: #333333;
+    font-weight: bold;
+}
+
+.product-sku {
+    font-size: 14px;
+    color: #999999;
+}
+
+.price-section {
+    padding: 20px;
+    background-color: #fff5f5;
+    border-radius: 8px;
+}
+
+/* UX 痛點：價格資訊排版混亂，難以辨識優惠價 */
+.price-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.price-row .original-price {
+    font-size: 18px;
+    color: #bbbbbb;
+}
+
+.price-row .sale-price {
+    font-size: 19px;
+    color: #999999;
+}
+
+.discount-badge {
+    background-color: #e8c8c8;
+    color: #999999;
+    padding: 3px 7px;
+    border-radius: 3px;
+    font-size: 17px;
+}
+
+.price-validity {
+    font-size: 11px;
+    color: #aaaaaa;
+}
+
+/* 促銷活動 */
+.promotion-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.promotion-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.promo-tag {
+    background-color: #b40101;
+    color: #ffffff;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.promo-text {
+    color: #666666;
+}
+
+/* 商品特點 */
+.product-highlights {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.product-highlights ul {
+    list-style: none;
+}
+
+.product-highlights li {
+    padding: 5px 0;
+    color: #333333;
+}
+
+/* 商品規格 */
+.product-specs {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.spec-row {
+    display: flex;
+    font-size: 14px;
+}
+
+.spec-label {
+    color: #666666;
+    width: 100px;
+}
+
+.spec-value {
+    color: #333333;
+}
+
+/* 數量選擇 */
+/* UX 痛點：數量按鈕太小，難以點擊 */
+.quantity-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.quantity-section label {
+    font-size: 15px;
+    color: #333333;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+}
+
+.quantity-btn {
+    width: 18px;
+    height: 18px;
+    border: none;
+    background-color: #f5f5f5;
+    font-size: 10px;
+    color: #999999;
+    cursor: pointer;
+}
+
+.quantity-btn:hover {
+    background-color: #eeeeee;
+}
+
+#quantity-input {
+    width: 35px;
+    height: 18px;
+    text-align: center;
+    border: none;
+    border-left: 1px solid #e0e0e0;
+    border-right: 1px solid #e0e0e0;
+    font-size: 9px;
+}
+
+/* 操作按鈕 */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    padding: 15px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+/* UX 痛點：按鈕顏色對比不足，不清楚哪個是主要動作 */
+.btn-add-cart-large {
+    flex: 2;
+    background-color: #f0f0f0;
+    color: #888888;
+    border: 1px solid #d0d0d0;
+}
+
+.btn-add-cart-large:hover {
+    background-color: #e8e8e8;
+    color: #777777;
+}
+
+.btn-buy-now-large {
+    flex: 2;
+    background-color: #d4a5a5;
+    color: #ffffff;
+}
+
+.btn-buy-now-large:hover {
+    background-color: #c99999;
+}
+
+.btn-wishlist {
+    flex: 1;
+    background-color: #fafafa;
+    color: #999999;
+    border: 1px solid #e8e8e8;
+}
+
+.btn-wishlist:hover {
+    border-color: #d0d0d0;
+    color: #888888;
+}
+
+/* 配送資訊 */
+/* UX 痛點：配送選項字體太小，不易閱讀 */
+.shipping-info,
+.payment-info {
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}
+
+.shipping-info h3,
+.payment-info h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #666666;
+}
+
+.shipping-option {
+    margin: 8px 0;
+}
+
+.shipping-option label {
+    font-size: 11px;
+    color: #999999;
+    margin-left: 5px;
+}
+
+.payment-methods {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.payment-method {
+    padding: 8px 15px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #666666;
+}
+
+/* 商品說明區 */
+.product-description-section {
+    margin: 40px 0;
+}
+
+.tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.tab-btn {
+    padding: 15px 30px;
+    background-color: transparent;
+    border: none;
+    color: #666666;
+    font-size: 15px;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s;
+}
+
+.tab-btn:hover {
+    color: #b40101;
+}
+
+.tab-btn.active {
+    color: #b40101;
+    border-bottom-color: #b40101;
+}
+
+.tab-content {
+    display: none;
+    padding: 30px 0;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.tab-content h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+.tab-content h3,
+.tab-content h4 {
+    margin: 20px 0 10px;
+    color: #333333;
+}
+
+.description-content {
+    line-height: 1.8;
+    color: #666666;
+}
+
+/* UX 痛點：商品說明文字太小，難以閱讀 */
+.description-content p,
+.description-content li {
+    font-size: 11px;
+    color: #999999;
+    line-height: 1.4;
+}
+
+.description-content ul {
+    margin: 10px 0 10px 20px;
+}
+
+.description-content li {
+    margin: 5px 0;
+}
+
+.spec-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.spec-table th,
+.spec-table td {
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+.spec-table th {
+    background-color: #f5f5f5;
+    font-weight: bold;
+    width: 200px;
+}
+
+.shipping-details ul {
+    margin: 10px 0 10px 20px;
+}
+
+.shipping-details li {
+    margin: 8px 0;
+    color: #666666;
+}
+
+/* 推薦商品 */
+.recommended-section {
+    margin: 40px 0;
+}
+
+.recommended-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+.recommended-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product-card-small {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+}
+
+.product-card-small img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.product-card-small h4 {
+    font-size: 14px;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.product-card-small .price {
+    font-size: 16px;
+    color: #b40101;
+    font-weight: bold;
+}
+
+/* ========== 購物車頁面 ========== */
+.cart-page {
+    padding: 20px 0;
+}
+
+.page-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #333333;
+}
+
+.cart-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+/* 空購物車 */
+.empty-cart {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.empty-cart p {
+    font-size: 18px;
+    color: #666666;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    padding: 12px 30px;
+    background-color: #b40101;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.btn-primary:hover {
+    background-color: #900000;
+}
+
+/* 購物車項目 */
+.cart-item {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.cart-item-image {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.cart-item-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cart-item-title {
+    font-size: 16px;
+    color: #333333;
+    font-weight: bold;
+}
+
+.cart-item-spec {
+    font-size: 14px;
+    color: #666666;
+}
+
+.cart-item-price {
+    font-size: 18px;
+    color: #b40101;
+    font-weight: bold;
+}
+
+.cart-item-quantity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cart-qty-btn {
+    width: 18px;
+    height: 18px;
+    border: 1px solid #e0e0e0;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+    font-size: 10px;
+}
+
+.cart-qty-input {
+    width: 35px;
+    height: 18px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 9px;
+}
+
+.cart-item-remove {
+    align-self: flex-start;
+    padding: 8px 15px;
+    background-color: transparent;
+    color: #999999;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.cart-item-remove:hover {
+    color: #b40101;
+    border-color: #b40101;
+}
+
+/* 購物車摘要 */
+.cart-summary {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    position: sticky;
+    top: 20px;
+}
+
+.cart-summary h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: #666666;
+}
+
+.discount-row {
+    color: #4CAF50;
+}
+
+.summary-divider {
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 20px 0;
+}
+
+.total-row {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.btn-checkout {
+    width: 100%;
+    padding: 15px;
+    background-color: #b40101;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.btn-checkout:hover {
+    background-color: #900000;
+}
+
+.continue-shopping {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.continue-shopping a {
+    color: #666666;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+/* 促銷資訊 */
+.promo-info {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #fff5f5;
+    border-radius: 8px;
+}
+
+.promo-info h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333333;
+}
+
+.promo-info ul {
+    list-style: none;
+    font-size: 14px;
+    color: #666666;
+}
+
+.promo-info li {
+    margin: 8px 0;
+}
+
+/* ========== Toast 提示 ========== */
+.toast-container {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.toast {
+    background-color: #4CAF50;
+    color: #ffffff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    min-width: 250px;
+    animation: slideIn 0.3s ease-out;
+}
+
+.toast.error {
+    background-color: #f44336;
+}
+
+.toast.warning {
+    background-color: #FF9800;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* ========== UX 痛點：不明顯的 Toast 通知 ========== */
+/* 問題：Toast 太小、顏色不明顯、位置太邊緣 */
+.toast-subtle {
+    background-color: #e8e8e8;
+    color: #888888;
+    padding: 8px 12px;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    min-width: 150px;
+    font-size: 11px;
+    animation: fadeInSlow 0.5s ease-out;
+}
+
+@keyframes fadeInSlow {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 0.6;
+    }
+}
+
+/* ========== Footer ========== */
+.footer {
+    background-color: #333333;
+    color: #ffffff;
+    padding: 40px 0 20px;
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-section h4 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.footer-section a {
+    display: block;
+    color: #cccccc;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.footer-section a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #555555;
+    color: #999999;
+    font-size: 14px;
+}
+
+/* ========== 響應式設計 ========== */
+@media (max-width: 768px) {
+    .header-top {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-bar {
+        max-width: 100%;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-detail-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-container {
+        grid-template-columns: 1fr;
+    }
+
+    .recommended-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+.product-card-simple {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.product-card-simple * {
+    pointer-events: none;
+}
